@@ -88,11 +88,13 @@ I work on the data side of business problems: **Excel, SQL and Power BI** for th
 </picture>
 </a>
 
+<a href="https://github.com/Xaarios/olist-marketplace-analysis">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/card-retail-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-retail-light.svg">
-  <img src="./assets/card-retail-light.svg" width="1200" alt="Retail sales analysis, SQL and Excel over 2,400 synthetic orders.">
+  <img src="./assets/card-retail-light.svg" width="1200" alt="Olist marketplace analysis, 99,441 real orders. Delivery promises, repeat customers, seller concentration.">
 </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
